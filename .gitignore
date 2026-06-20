@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Build artifacts
+build/
+dist/
+*.spec
+*.exe
+
+# Local settings
+config.json
+config.local.json
+.env
+*.log
+*.tmp
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Shared-folder runtime directories
+文字起こし依頼/
+文字起こし処理中/
+文字起こし完了/
+文字起こし失敗/
+_status/
+
+# Large input/output files
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+*.ogg
+*.mp4
+*.webm
+*.mov
+*.mkv
+
+# Generated job artifacts
+*_segments.csv
+*_文字起こし結果.txt
+_all_*.txt
+処理結果.json
+文字抽出できなかったファイル.json
+使用したAIへの指示.txt
+_error.txt
